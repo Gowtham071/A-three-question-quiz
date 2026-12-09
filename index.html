@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Three-Question Quiz — TASK-FSD-03</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Quick Knowledge Quiz</h1>
+      <p id="progress-text" class="subtitle">Question 1 of 3</p>
+    </header>
+
+    <section id="quiz-section">
+      <h2 id="question-text" class="question-text"></h2>
+      <div id="options-container" class="options-container"></div>
+      <p id="feedback-text" class="feedback-text" role="status" aria-live="polite"></p>
+      <button type="button" id="next-btn" class="next-btn hidden">Next Question</button>
+    </section>
+
+    <section id="result-section" class="result-section hidden">
+      <h2>Quiz Complete!</h2>
+      <p id="final-score" class="final-score"></p>
+      <p id="score-summary" class="score-summary"></p>
+      <button type="button" id="restart-btn" class="restart-btn">Restart Quiz</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
